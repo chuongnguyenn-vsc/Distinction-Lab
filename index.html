@@ -1047,7 +1047,9 @@
   .team-note p{ margin:0; font-size:16.5px; line-height:1.65; letter-spacing:-.01em; color:#cfcfcf; }
   .team-note p b{ color:var(--accent); font-weight:600; }
   @media (max-width:820px){ .team-lead{ grid-template-columns:1fr; max-width:460px; } }
-  .team-wide{ max-width:1000px; margin:24px auto 0; border:1px solid var(--glass-border); border-radius:28px; overflow:hidden; background:var(--glass); }
+  .team-meetings{ display:grid; grid-template-columns:1fr 1fr; gap:16px; max-width:1100px; margin:24px auto 0; }
+  @media (max-width:760px){ .team-meetings{ grid-template-columns:1fr; } }
+  .team-wide{ margin:0; border:1px solid var(--glass-border); border-radius:28px; overflow:hidden; background:var(--glass); }
   .team-wide img{ display:block; width:100%; height:auto; }
   .team-wide figcaption{ padding:14px 22px; font-size:14px; color:var(--slate); }
   .team-video{ margin:56px auto 0; max-width:960px; }
@@ -1264,19 +1266,19 @@
 text labels</span></div>
         </a>
         <a class="card" href="#label">
-          <div class="thumb"><video autoplay muted loop playsinline preload="metadata" poster="/assets/card-audio.jpg" src="/assets/card-audio.mp4"></video></div>
+          <div class="thumb"><video autoplay muted loop playsinline preload="metadata" poster="/assets/card-audio-v2.jpg" src="/assets/card-audio-v2.mp4"></video></div>
           <div class="meta"><span>Transcription
 &amp; audio annotation</span><span>Native speakers,
 speaker labels</span></div>
         </a>
         <a class="card" href="#label">
-          <div class="thumb"><video autoplay muted loop playsinline preload="metadata" poster="/assets/card-speech.jpg" src="/assets/card-speech.mp4"></video></div>
+          <div class="thumb"><video autoplay muted loop playsinline preload="metadata" poster="/assets/card-speech-v2.jpg" src="/assets/card-speech-v2.mp4"></video></div>
           <div class="meta"><span>Speech data
 collection</span><span>Verified speakers,
 consent records</span></div>
         </a>
         <a class="card" href="#label">
-          <div class="thumb"><video autoplay muted loop playsinline preload="metadata" poster="/assets/card-ego.jpg" src="/assets/card-ego.mp4"></video></div>
+          <div class="thumb"><video autoplay muted loop playsinline preload="metadata" poster="/assets/card-ego-v2.jpg" src="/assets/card-ego-v2.mp4"></video></div>
           <div class="meta"><span>Egocentric video
 collection</span><span>First-person footage,
 faces blurred</span></div>
@@ -1837,10 +1839,16 @@ faces blurred</span></div>
           <p>Today that means five services run by one accountable team: annotation, transcription, speech collection, egocentric video collection and managed annotator teams, each with quality review built in.</p>
         </div>
       </div>
-      <figure class="team-wide reveal">
-        <img src="assets/team-photo.jpg" alt="The Distinction Lab team on a video call" width="1340" height="870" decoding="async" loading="lazy">
-        <figcaption>The Distinction Lab team, working across time zones.</figcaption>
-      </figure>
+      <div class="team-meetings">
+        <figure class="team-wide reveal">
+          <img src="assets/team-meeting-1.jpg" alt="Distinction Lab team in a weekly business development meeting" width="1600" height="900" decoding="async" loading="lazy">
+          <figcaption>Weekly business development meeting</figcaption>
+        </figure>
+        <figure class="team-wide reveal">
+          <img src="assets/team-meeting-2.jpg" alt="Distinction Lab team welcoming session on video call" width="1600" height="900" decoding="async" loading="lazy">
+          <figcaption>Welcoming session for new teammates</figcaption>
+        </figure>
+      </div>
       <div class="team-video">
         <div class="team-video-head"><span class="team-video-tag">Watch</span><h3>Meet the team in their own words</h3></div>
         <div class="team-video-frame">
