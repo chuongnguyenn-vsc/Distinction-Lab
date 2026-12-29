@@ -16,7 +16,7 @@
 ## Pricing (reference)
 Bounding box annotation: $0.04 per box at 1,000 boxes ($40), $0.03 at 10,000 ($300), $0.025 at 100,000 ($2,500), from $0.022 at 500,000+ (from $11,000, quoted). Polygon $0.06, keypoint $0.02, text entity $0.025, segmentation mask from $0.12 per label.
 Vietnamese transcription $0.75-1.00 per audio minute. Speech data collection $110-135 per finished audio hour. Egocentric video collection (pilot) $40 per usable hour. Managed data team $7-8 per annotator hour. RLHF and model evaluation quoted per project.
-Free sample: 200 labels or 1 audio hour. First-time users get 10% off their first order, capped at $500.
+Free sample: 200 labels or 1 audio hour. First-time clients get up to a $500 discount on their first project.
 
 ## Pages
 - Bounding box annotation: https://www.distinctionlab.site/bounding-box-annotation/
