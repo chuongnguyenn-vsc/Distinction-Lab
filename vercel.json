@@ -1,5 +1,8 @@
 {
   "trailingSlash": true,
+  "rewrites": [
+    { "source": "/api/:name/", "destination": "/api/:name" }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",

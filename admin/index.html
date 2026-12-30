@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#000000">
+<title>Admin | Distinction Lab</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<link rel="preload" as="style" href="https://db.onlinewebfonts.com/c/8cb707a9b8a73f8a7403336b861c3074?family=BubbledotICG-FinePos" onload="this.onload=null;this.rel='stylesheet'">
+<link rel="stylesheet" href="/assets/page.css">
+<link rel="stylesheet" href="/assets/careers.css?v=1">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><img src="/assets/logo.png" alt="" width="34" height="34"><span>Distinction Lab</span></a>
+<nav class="links" aria-label="Main"><a href="/careers/">View careers page</a></nav>
+<button class="cr-btn ghost sm" id="logout" type="button" hidden>Log out</button>
+</div></header>
+<div class="ad-wrap">
+<section class="ad-card" id="login">
+<h2>Admin login</h2>
+<form id="login-form" class="cr-form" style="padding:0">
+<label>Password<input type="password" id="pw" autocomplete="current-password" required></label>
+<div class="cr-msg err" id="login-err" hidden></div>
+<div class="cr-actions"><button class="cr-btn" type="submit">Log in</button></div>
+</form>
+</section>
+<div id="panel" hidden>
+<section class="ad-card">
+<h2 id="form-title">Post a job or event</h2>
+<form id="job-form">
+<input type="hidden" name="id">
+<div class="ad-grid">
+<label class="full">Title *<input name="title" required maxlength="140" placeholder="e.g. Vietnamese speech recording session"></label>
+<label>Type<select name="type"><option>Event</option><option>Project</option><option>Part-time</option><option>Full-time</option><option>Contract</option><option>Internship</option></select></label>
+<label>Status<select name="status"><option value="open">Open</option><option value="closed">Closed</option></select></label>
+<label>Location<input name="location" value="Remote" maxlength="100"></label>
+<label>Compensation<input name="compensation" maxlength="100" placeholder="e.g. $20 per hour"></label>
+<label>Event date<input name="eventDate" maxlength="100" placeholder="e.g. 15 Jan 2027, 9am"></label>
+<label>Sign-up deadline<input name="deadline" type="date"></label>
+<label>Spots available<input name="spots" type="number" min="0" max="100000"></label>
+<label class="full">Short summary (shown on the card)<input name="summary" maxlength="300"></label>
+<label class="full">Description (start a line with "- " for bullets)<textarea name="description" maxlength="5000"></textarea></label>
+<label class="full">Requirements<textarea name="requirements" maxlength="3000"></textarea></label>
+</div>
+<div class="cr-msg" id="job-msg" hidden style="margin-top:14px"></div>
+<div class="cr-actions" style="margin-top:14px"><button class="cr-btn ghost" type="button" id="reset">Clear</button><button class="cr-btn" type="submit" id="save">Publish</button></div>
+</form>
+</section>
+<section class="ad-card"><h2>Your jobs</h2><div id="jobs"></div></section>
+<section class="ad-card"><h2>Sign-ups</h2>
+<div class="ad-btns" style="margin-bottom:14px"><label style="min-width:240px">Filter<select id="filter"><option value="">All</option></select></label><button class="cr-btn ghost sm" id="csv" type="button" style="align-self:end">Download CSV</button></div>
+<div class="ad-table"><table><thead><tr><th>Date</th><th>Job</th><th>Name</th><th>Email</th><th>Phone</th><th>Country</th><th>Languages</th><th>Message</th></tr></thead><tbody id="apps"></tbody></table></div>
+</section>
+</div>
+</div>
+<script src="/assets/admin.js?v=1"></script>
+</body>
+</html>
